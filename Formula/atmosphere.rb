@@ -8,10 +8,10 @@
 class Atmosphere < Formula
   desc "CLI for the Atmosphere real-time Java framework — run samples, scaffold projects"
   homepage "https://github.com/Atmosphere/atmosphere"
-  url "https://github.com/Atmosphere/atmosphere/archive/refs/tags/atmosphere-4.0.79.tar.gz"
-  sha256 "3545b8546ac2d8b80bf52de5099a2b1646ff7d3984c1f65919b1088ba19d8e11"
+  url "https://github.com/Atmosphere/atmosphere/archive/refs/tags/atmosphere-4.0.80.tar.gz"
+  sha256 "7f0dc4ab6c541b8f9f97e4d380abc2fe77fa0d244229ebc00c297761b09d1ce2"
   license "Apache-2.0"
-  version "4.0.79"
+  version "4.0.80"
 
   depends_on "openjdk@21"
 
